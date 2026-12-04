@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <title>Truco!!!</title>
+</head>
+<body>
+    <div class="container">
+        <div class="accordion accordion-flush" id="accordionFaq">
+            <!--PERGUNTA 1-->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta1" aria-expanded="true" aria-controls="pergunta1">
+                        1. Qual é a diferença entre o Truco Mineiro e o Truco Paulista?
+                    </button>
+                </h2>
+                <div id="pergunta1" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        A principal diferença está nas manilhas e na pontuação. No Truco Mineiro, as manilhas são fixas (não existe "vira"): a ordem da mais forte para a mais fraca é sempre Zap (4 de paus), Sete de Copas, Espadilha (Ás de espadas) e Sete de Ouros. Além disso, a rodada normal começa valendo 2 pontos e os pedidos sobem para 4 (truco), 6, 10 e 12 pontos (a queda). Já no Truco Paulista, as manilhas mudam a cada rodada conforme a carta virada na mesa, e a mão normal vale 1 ponto.
+                    </div>
+                </div>
+            </div>
+            <!--PERGUNTA 2-->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta2" aria-expanded="false" aria-controls="pergunta2">
+                        2. Como funciona a pontuação quando alguém pede Truco, Seis, Dez ou Doze?
+                    </button>
+                </h2>
+                <div id="pergunta2" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        No Truco Mineiro, cada queda vale 12 pontos. A pontuação de cada mão funciona assim:
+                        <br>
+                        1-- Mão normal: vale 2 pontos <br>
+                        2-- Truco: sobe a aposta para 4 pontos (se o adversário correr, quem trucou ganha 2 pontos). <br>
+                        3-- Seis: sobe para 6 pontos (se correr, o adversário ganha 4 pontos). <br>
+                        4-- Dez: sobe para 10 pontos (se correr, o adversário ganha 6 pontos). <br>
+                        5-- Doze: vale o jogo inteiro, 12 pontos (se correr, o adversário ganha 10 pontos). <br>
+                    </div>
+                </div>
+            </div>
+            <!--PERGUNTA 3-->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta3" aria-expanded="false" aria-controls="pergunta3">
+                        3. O que acontece quando uma rodada dá empate (carta "cangada")?
+                    </button>
+                </h2>
+                <div id="pergunta3" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        O desempate depende de em qual das três vazas (turnos) da mão o empate ocorreu:
+                        <br>
+                        - Empate na 1ª vaza: Quem vencer a 2ª vaza ganha a mão imediatamente. Se a 2ª também empatar, decide-se na 3ª. <br>
+                        - Empate na 2ª vaza: Vence a mão quem ganhou a 1ª vaza. <br>
+                        - Empate na 3ª vaza: Vence a mão quem ganhou a 1ª vaza. Se todas as três vazas empatarem, ninguém pontua naquela rodada. <br>
+                    </div>
+                </div>
+            </div>
+            <!--PERGUNTA 4-->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta4" aria-expanded="false" aria-controls="pergunta4">
+                        4. Como funciona a "Mão de Dez"?
+                    </button>
+                </h2>
+                <div id="pergunta4" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        Quando uma dupla atinge 10 pontos no placar, entra na chamada Mão de Dez. Antes de jogar a primeira carta, os parceiros podem olhar as cartas um do outro e decidir se aceitam jogar a rodada (que já começa valendo 4 pontos, fechando os 12 em caso de vitória) ou se correm (cedendo 2 pontos ao adversário). Nessa rodada, ninguém pode pedir truco: se a dupla que está com 10 pontos pedir truco por engano, perde a queda automaticamente.
+                    </div>
+                </div>
+            </div>
+            <!--PERGUNTA 5-->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta5" aria-expanded="false" aria-controls="pergunta5">
+                        5. Quais cartas são usadas no baralho do Truco Mineiro?
+                    </button>
+                </h2>
+                <div id="pergunta5" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        Utiliza-se um baralho comum de 40 cartas, removendo-se os 8, 9, 10 e os curingas. A ordem de força das cartas comuns (da mais forte para a mais fraca, desconsiderando as manilhas fixas) é: 3, 2, Ás (exceto o de espadas, que é manilha), Rei (K), Valete (J), Dama (Q), 7 (exceto copas e ouros), 6, 5 e 4 (exceto paus).
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
